@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app">
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+            <button id="search-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+            <button id="location-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 6.6-6.75 11.25-6.75 11.25S5.25 17.1 5.25 10.5a7.5 7.5 0 0 1 15 0Z" />
+                </svg>
+            </button>
+        </div>
+
+        <div class="weather-info-container">
+            <div class="weather-info">
+                <div class="location-date">
+                    <h2 id="city-name"></h2>
+                    <p id="current-date"></p>
+                </div>
+                <div class="main-temp-section">
+                    <div class="temp-icon">
+                        <img id="weather-icon" src="" alt="Weather Icon">
+                        <span id="temperature"></span>
+                    </div>
+                    <p id="weather-condition"></p>
+                </div>
+                <div class="additional-info">
+                    <div class="info-card">
+                        <p>Wind</p>
+                        <p id="wind-speed"></p>
+                    </div>
+                    <div class="info-card">
+                        <p>Humidity</p>
+                        <p id="humidity"></p>
+                    </div>
+                    <div class="info-card">
+                        <p>Pressure</p>
+                        <p id="pressure"></p>
+                    </div>
+                    <div class="info-card">
+                        <p>UV Index</p>
+                        <p id="uv-index"></p>
+                    </div>
+                    <div class="info-card">
+                        <p>Cloud Cover</p>
+                        <p id="cloud-cover"></p>
+                    </div>
+                    <div class="info-card">
+                        <p>Feels Like</p>
+                        <p id="feels-like"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="forecast-button-container">
+           <button id="forecast-btn">5-Day Forecast</button>
+       </div>
+
+      
+
+       <div id="forecast-modal" class="modal">
+           <div class="modal-content">
+               <span class="close-button">&times;</span>
+               <h3>5-Day Forecast</h3>
+               <div id="forecast-cards" class="forecast-cards">
+                   </div>
+           </div>
+       </div>
+
+        <div id="error-message" class="error-message">
+            <p>City not found. Please try again.</p>
+        </div>
+   </div>
+  
+    
+    <script src="script.js"></script>
+</body>
+</html>
